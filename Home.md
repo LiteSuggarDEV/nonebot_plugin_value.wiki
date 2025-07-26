@@ -66,6 +66,7 @@ plugins = ["nonebot_plugin_value"]
 
 添加依赖后，请重新启动 nonebot2
 
+### [API-DOCS](./docs/api.md)
 
 ### 更新迁移
 
