@@ -51,7 +51,7 @@ erDiagram
 
 ### [标准 API(表现层)](./api-standard.md)
 
-### [进阶 API(服务层)](./apis/advanced.md)
+### [进阶 API(服务层)](./api-advanced.md)
 
 ### [底层 API(数据层)](./api-kernel.md)
 
